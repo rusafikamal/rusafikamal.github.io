@@ -212,8 +212,9 @@ def build(check=False):
         month = p.get("sort_month")
         if not isinstance(month, str) or not re.fullmatch(r"[0-9]{4}-(0[1-9]|1[0-2])", month):
             raise ValueError(f"Invalid sort_month for {slug}, expected YYYY-MM")
-        if not e(p.get("period")).strip():
-            raise ValueError(f"Missing period for {slug}")
+        date = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) [0-9]{4}"
+        if not re.fullmatch(rf"{date} – (?:{date}|Present)", e(p.get("period"))):
+            raise ValueError(f"Use month and year for both dates or Present for {slug}")
         projects.append(p)
     # Stable sorting preserves the configured order within each month.
     projects.sort(key=lambda project: project["sort_month"], reverse=True)

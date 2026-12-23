@@ -1,0 +1,116 @@
+{
+  "slug": "makerspace-vr",
+  "card": {
+    "title": "Makerspace VR walkthrough",
+    "meta": "Virtual reality",
+    "summary": "I built a virtual version of the uOttawa Makerspace so visitors could explore the workshop layout before coming in person.",
+    "tags": [
+      "LiDAR",
+      "Blender",
+      "Hammer"
+    ],
+    "wide": false,
+    "cover": {
+      "path": "images/makerspace-vr/workshop.webp",
+      "alt": "Textured Makerspace model with a central workbench and storage shelves"
+    }
+  },
+  "page": {
+    "title": "Makerspace VR walkthrough",
+    "browser_title": "Makerspace VR walkthrough · Rusafi Kamal",
+    "description": "I built a virtual version of the uOttawa Makerspace so visitors could explore the workshop layout before coming in person.",
+    "intro": "I built a virtual version of the uOttawa Makerspace so visitors could explore the workshop layout before coming in person.",
+    "tags": [
+      "LiDAR",
+      "Blender",
+      "Hammer"
+    ],
+    "facts": [
+      {
+        "label": "Location",
+        "value": "uOttawa Makerspace"
+      },
+      {
+        "label": "Capture",
+        "value": "Mobile LiDAR"
+      }
+    ],
+    "cover": {
+      "path": "images/makerspace-vr/workshop.webp",
+      "alt": "Textured Makerspace model with a central workbench and storage shelves",
+      "caption": "The view from the workbench shows how the tables, columns and storage shelves fit together."
+    },
+    "sections": [
+      {
+        "title": "Capturing the workshop",
+        "paragraphs": [
+          "I scanned the Makerspace with a phone using LiDAR. I wanted someone entering the virtual room to recognize the work areas and see how much space separates the benches."
+        ],
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/makerspace-vr/scan.webp",
+            "alt": "Phone scan with a blue overlay on the workshop walls",
+            "caption": "The overlay shows scan coverage around the tables and doorway."
+          },
+          {
+            "path": "images/makerspace-vr/floor-plan.webp",
+            "alt": "Simplified 3D floor plan with furniture and walls",
+            "caption": "The floor plan makes the paths between workstations easier to see."
+          }
+        ]
+      },
+      {
+        "title": "From scan to mesh",
+        "paragraphs": [
+          "The textured scan captures details like the contents of the shelves. In Blender, I could inspect the same room without colour and see where the scan left gaps or rough edges."
+        ],
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/makerspace-vr/lidar.webp",
+            "alt": "Overhead view of the textured LiDAR reconstruction",
+            "caption": "The scan preserves the colours and positions of the workstations."
+          },
+          {
+            "path": "images/makerspace-vr/blender.webp",
+            "alt": "Untextured workshop mesh in Blender",
+            "caption": "The bare mesh reveals uneven edges along the walls and around furniture."
+          }
+        ]
+      },
+      {
+        "title": "Restoring the surface detail",
+        "paragraphs": [
+          "I used texture maps to bring the colours of the workshop back onto the mesh. The scattered shapes in these images correspond to different surfaces in the room."
+        ],
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/makerspace-vr/textures.webp",
+            "alt": "Two texture maps containing fragments of the workshop scan",
+            "caption": "The red cabinets and worktops appear in pieces here. On the model, those pieces wrap around the furniture."
+          }
+        ]
+      },
+      {
+        "title": "Setting up the VR scene",
+        "paragraphs": [
+          "I placed the textured model in Hammer, set a starting point for the visitor and added spotlights. The overhead view helped me position the lights around the work areas."
+        ],
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/makerspace-vr/hammer.webp",
+            "alt": "Hammer editor showing the workshop, two spotlights and a player start",
+            "caption": "The upper viewport shows the lit workshop. The plan view below shows the room from above."
+          }
+        ]
+      }
+    ],
+    "gallery": [],
+    "report": null
+  },
+  "period": "Jan 2026 – Apr 2026",
+  "sort_month": "2026-04"
+}
