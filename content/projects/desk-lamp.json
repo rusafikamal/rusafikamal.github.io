@@ -1,0 +1,78 @@
+{
+  "slug": "desk-lamp",
+  "card": {
+    "title": "Articulated desk lamp",
+    "meta": "Reverse engineering · 1:1 scale",
+    "summary": "For my first SolidWorks project, I modelled a full desk lamp, down to its springs, pivot pins and fasteners.",
+    "tags": [
+      "SolidWorks",
+      "Assembly",
+      "Drafting"
+    ],
+    "wide": false,
+    "cover": {
+      "path": "images/desk-lamp/full.webp",
+      "alt": "Complete articulated lamp model with spring-supported arms"
+    }
+  },
+  "page": {
+    "title": "Articulated desk lamp",
+    "browser_title": "Articulated desk lamp · Rusafi Kamal",
+    "description": "For my first SolidWorks project, I modelled a full desk lamp, down to its springs, pivot pins and fasteners.",
+    "intro": "For my first SolidWorks project, I modelled a full desk lamp, down to its springs, pivot pins and fasteners.",
+    "tags": [
+      "SolidWorks",
+      "Assembly",
+      "Drafting"
+    ],
+    "facts": [
+      {
+        "label": "Scale",
+        "value": "1:1"
+      },
+      {
+        "label": "Documentation",
+        "value": "Assembly drawing and bill of materials"
+      }
+    ],
+    "cover": {
+      "path": "images/desk-lamp/full.webp",
+      "alt": "Complete articulated lamp model with spring-supported arms"
+    },
+    "sections": [
+      {
+        "title": "Modelling the assembly",
+        "paragraphs": [
+          "I recreated the lamp component by component, from the base and paired links to the shade. The spring hooks, small brackets and fasteners show how the moving parts fit together."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Documenting the parts",
+        "paragraphs": [
+          "I prepared dimensioned front and side views and an exploded view. Numbered callouts connect each part to its entry in the bill of materials."
+        ],
+        "bullets": []
+      }
+    ],
+    "gallery": [
+      {
+        "path": "images/desk-lamp/full.webp",
+        "alt": "Complete articulated lamp model with spring-supported arms"
+      },
+      {
+        "path": "images/desk-lamp/drawing.webp",
+        "alt": "Dimensioned drawing, exploded assembly and bill of materials"
+      },
+      {
+        "path": "images/desk-lamp/base.webp",
+        "alt": "Twin extension springs and lower pivot bracket"
+      },
+      {
+        "path": "images/desk-lamp/joint.webp",
+        "alt": "Upper linkage, pivot and spring anchors"
+      }
+    ],
+    "report": null
+  }
+}

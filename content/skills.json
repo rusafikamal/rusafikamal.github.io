@@ -10,12 +10,15 @@
     ]
   },
   {
-    "category": "Engineering practice",
+    "category": "Analysis & drafting",
     "skills": [
-      "GD&T",
-      "DFM",
+      "ANSYS",
+      "SimScale",
       "FEA",
-      "Telemetry analysis"
+      "CFD",
+      "GD&T",
+      "Engineering drawings",
+      "AiM telemetry"
     ]
   },
   {
@@ -23,7 +26,11 @@
     "skills": [
       "3D printing",
       "CNC machining",
-      "Laser cutting"
+      "Laser cutting",
+      "Vacuum forming",
+      "Casting",
+      "Soldering",
+      "DFM"
     ]
   },
   {

@@ -2,78 +2,77 @@
   "slug": "omega",
   "card": {
     "title": "Omega smart glasses",
-    "meta": "Sep 2024 - Dec 2024",
-    "summary": "I led a four-person team building a vision prototype that identifies obstacles and gives spoken alerts.",
+    "meta": "Software concept · 2024",
+    "summary": "I led a four-person mechanical engineering team in building a software prototype for hands-free obstacle detection and audio cues.",
     "tags": [
       "Python",
       "OpenCV",
-      "YOLOv5"
+      "Shabodi API"
     ],
     "wide": false,
-    "cover": null
+    "cover": {
+      "path": "images/omega/demo.webp",
+      "alt": "Omega demonstration booth with the software running on two laptops"
+    }
   },
   "page": {
-    "title": "Omega Glasses",
-    "browser_title": "Omega Glasses – Rusafi",
-    "description": "An AI-powered assistive vision system using computer vision, object detection, and real-time audio feedback to support visually impaired individuals.",
-    "intro": "An AI-powered assistive vision system designed to improve environmental awareness and independent navigation for visually impaired individuals.",
+    "title": "Omega smart glasses",
+    "browser_title": "Omega smart glasses · Rusafi Kamal",
+    "description": "I led a four-person mechanical engineering team in building a software prototype for hands-free obstacle detection and audio cues.",
+    "intro": "I led a four-person mechanical engineering team in building a software prototype for hands-free obstacle detection and audio cues.",
     "tags": [
       "Python",
-      "Computer Vision",
-      "YOLO",
-      "Assistive Technology"
+      "OpenCV",
+      "Shabodi API"
     ],
     "facts": [
       {
-        "label": "Context",
-        "value": "University of Ottawa | Engineering Design Project"
+        "label": "Team",
+        "value": "Team Dismiss · 4 members"
       },
       {
-        "label": "Tools",
-        "value": "Python, OpenCV, YOLO, Visual Studio, Speech Recognition"
-      },
-      {
-        "label": "Timeline",
-        "value": "September 2024 – December 2024"
+        "label": "Role",
+        "value": "Team lead"
       },
       {
         "label": "Recognition",
-        "value": "Honorary Mention"
+        "value": "Design Day honorary mention"
       }
     ],
-    "cover": null,
+    "cover": {
+      "path": "images/omega/demo.webp",
+      "alt": "Omega demonstration booth with the software running on two laptops"
+    },
     "sections": [
       {
-        "title": "The Problem",
+        "title": "Learning beyond mechanical design",
         "paragraphs": [
-          "Individuals with visual impairments can face challenges identifying obstacles and navigating unfamiliar environments. The objective was to develop an accessible assistive system capable of detecting surrounding objects and communicating useful information through real-time audio feedback. The solution also needed to support intuitive, hands-free interaction and demonstrate the potential for integration with wearable hardware."
+          "Our four-person team set out to explore how smart glasses could help someone with a visual impairment identify nearby objects. I led the project as we moved from a Figma concept to a software demonstration."
         ],
         "bullets": []
       },
       {
-        "title": "What I Did",
-        "paragraphs": [],
-        "bullets": [
-          "Led a four-member team through the design, development, and testing of a computer vision-based assistive system.",
-          "Developed and tested a real-time object detection pipeline using Python, OpenCV, and YOLO, achieving approximately 90% detection accuracy during testing.",
-          "Implemented obstacle detection and audio notifications to alert users to objects in their surroundings.",
-          "Developed voice-controlled functionality to enable hands-free interaction with the system.",
-          "Contributed to the integration of computer vision software with the proposed wearable hardware platform.",
-          "Collaborated with team members to troubleshoot technical challenges, evaluate system performance, and refine the prototype."
-        ]
+        "title": "Integrating the prototype",
+        "paragraphs": [
+          "I developed and tested an object detection pipeline with Python, OpenCV and YOLO. We linked detection to spoken feedback and voice controls, and incorporated the Shabodi API into the application."
+        ],
+        "bullets": []
       },
       {
-        "title": "Results",
-        "paragraphs": [],
-        "bullets": [
-          "Developed a functional software prototype capable of identifying surrounding objects and providing real-time audio-based obstacle notifications.",
-          "Achieved approximately 90% object detection accuracy during testing.",
-          "Received an Honorary Mention for the project, recognizing its innovation and potential impact on accessibility.",
-          "Gained practical experience in computer vision, AI-assisted systems, team leadership, and interdisciplinary engineering design."
-        ]
+        "title": "Demonstration and limits",
+        "paragraphs": [
+          "Our object detector achieved approximately 90% accuracy in our prototype tests. We demonstrated the software concept at Design Day and received an honorary mention. The wearable headset remained a concept."
+        ],
+        "bullets": []
       }
     ],
-    "gallery": [],
-    "report": null
+    "gallery": [
+      {
+        "path": "images/omega/demo.webp",
+        "alt": "Omega demonstration booth with the software running on two laptops"
+      }
+    ],
+    "report": null,
+    "source": "https://makerepo.com/RusafiK/2117.omega-smart-glass-assistance-by-team-dismiss"
   }
 }

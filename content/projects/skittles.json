@@ -1,0 +1,104 @@
+{
+  "slug": "skittles",
+  "card": {
+    "title": "SkittleSort",
+    "meta": "Mechatronics · 2026",
+    "summary": "A colour sorter with a geared feed disc, five drawers and a web app for calibrating the machine from a phone.",
+    "tags": [
+      "ESP32",
+      "Servo control",
+      "3D printing"
+    ],
+    "wide": false,
+    "cover": {
+      "path": "images/skittles/machine.webp",
+      "alt": "Assembled sorter with hopper, clear frame and five collection drawers"
+    }
+  },
+  "page": {
+    "title": "SkittleSort",
+    "browser_title": "SkittleSort · Rusafi Kamal",
+    "description": "A colour sorter with a geared feed disc, five drawers and a web app for calibrating the machine from a phone.",
+    "intro": "A colour sorter with a geared feed disc, five drawers and a web app for calibrating the machine from a phone.",
+    "tags": [
+      "ESP32",
+      "Servo control",
+      "3D printing"
+    ],
+    "facts": [
+      {
+        "label": "Build",
+        "value": "Nov – Dec 2026"
+      },
+      {
+        "label": "Sorting cycle",
+        "value": "About 15 s per piece"
+      },
+      {
+        "label": "Interface",
+        "value": "Wi-Fi web app"
+      }
+    ],
+    "cover": {
+      "path": "images/skittles/machine.webp",
+      "alt": "Assembled sorter with hopper, clear frame and five collection drawers"
+    },
+    "sections": [
+      {
+        "title": "From hopper to drawer",
+        "paragraphs": [
+          "A rotating disc carries one Skittle from the hopper to a colour sensor. The ESP32 compares the reading with five saved colour references and moves a chute to the matching drawer. A 1:2 gear pair gives the disc a full turn from a 180° servo stroke."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Tuning the mechanism",
+        "paragraphs": [
+          "I replaced the fabric chute with a printed U-channel and added a lower bearing to reduce play. Running the servos at 60% speed softened abrupt movements. Drawer alignment and ridges on the chute still affected how reliably each piece landed."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Calibration and data collection",
+        "paragraphs": [
+          "I built a web interface to jog each servo in 0.5° or 5° steps, save drawer positions and capture sensor readings for each colour. The operation screen reports motion and infrared sensor states. It distinguishes counted releases from estimated cycles when the IR counter is off."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Testing",
+        "paragraphs": [
+          "In a one-bag trial the prototype took about 15 seconds per piece. The test exposed a source of interference from the infrared LED and showed where the drawers needed better alignment."
+        ],
+        "bullets": []
+      }
+    ],
+    "gallery": [
+      {
+        "path": "images/skittles/machine.webp",
+        "alt": "Assembled sorter with hopper, clear frame and five collection drawers"
+      },
+      {
+        "path": "images/skittles/power.webp",
+        "alt": "Power board with USB-C input and rocker switch"
+      },
+      {
+        "path": "images/morph/power.webp",
+        "alt": "Battery and regulator circuit shared with the MORPH build"
+      },
+      {
+        "path": "images/skittles/operation.webp",
+        "alt": "Operation screen with sensor status and event counts"
+      },
+      {
+        "path": "images/skittles/servo.webp",
+        "alt": "Manual servo controls and saved disc positions"
+      },
+      {
+        "path": "images/skittles/colour.webp",
+        "alt": "Colour references and live red, green, blue and clear readings"
+      }
+    ],
+    "report": null
+  }
+}

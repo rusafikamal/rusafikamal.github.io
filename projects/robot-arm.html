@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>3DOF robot arm – Rusafi</title>
-<meta name="description" content="A three-axis robot arm built around an ESP32 and controlled wirelessly over Bluetooth.">
+<title>Three-axis robotic arm · Rusafi Kamal</title>
+<meta name="description" content="I’m developing a battery-powered robotic arm with a geared rotary base and Bluetooth control.">
 <meta name="theme-color" content="#0a1a3a">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -35,8 +35,9 @@
   <div class="navbg glass" aria-hidden="true"></div>
   <nav aria-label="Main">
     <span class="lens" aria-hidden="true"></span>
-    <a class="me" href="../index.html#top">Rusafi</a>
+    <a class="me" href="../index.html#top">RK</a>
     <a href="../index.html#projects" data-current>Projects</a>
+    <a href="../index.html#experience">Experience</a>
     <a href="../index.html#skills">Skills</a>
     <a href="../index.html#about">About</a>
     <a href="../index.html#contact">Contact</a>
@@ -47,19 +48,19 @@
   <a class="back" href="../index.html#projects">All projects</a>
   <section class="phero">
     <div class="hero-card glass">
-      <h1 class="ptitle">3DOF robot arm</h1>
-      <p>A three-axis robot arm built around an ESP32 and controlled wirelessly over Bluetooth.</p>
-      <div class="stats"><span class="chip">ESP32</span><span class="chip">Robotics</span><span class="chip">Embedded</span></div>
-      <dl class="facts"><div><dt>Context</dt><dd>Personal project</dd></div><div><dt>Tools</dt><dd>ESP32, MG90S servos, Dabble, perfboard</dd></div></dl>
+      <h1 class="ptitle">Three-axis robotic arm</h1>
+      <p>I’m developing a battery-powered robotic arm with a geared rotary base and Bluetooth control.</p>
+      <div class="stats"><span class="chip">Robotics</span><span class="chip">ESP32</span><span class="chip">Gear design</span></div>
+      <dl class="facts"><div><dt>Status</dt><dd>In development</dd></div><div><dt>Target payload</dt><dd>150 g</dd></div><div><dt>Target joint travel</dt><dd>180° per joint</dd></div></dl>
     </div>
-    
+    <img class="cover" src="../images/robot-arm/base.webp" alt="Transparent CAD view of the geared rotary base and drive pinion">
   </section>
-  <section class="block"><h2>The problem</h2><div class="panel glass prose"><p>A small three-axis arm that moves reliably on battery power and can be driven wirelessly.</p></div></section>
-<section class="block"><h2>What I did</h2><div class="panel glass prose"><ul><li>Chose and wired MG90S servos for the three joints</li><li>Designed the power system: a LiPo battery with a boost converter</li><li>Laid out the electronics on perfboard</li><li>Wrote firmware with Dabble Bluetooth control and a passive buzzer for audio feedback</li><li>Built and refined it iteratively through hands-on testing in a makerspace</li></ul></div></section>
-<section class="block"><h2>Results</h2><div class="panel glass prose"><ul><li>A complete electronics and firmware package: servo drive, battery power, Bluetooth control, and buzzer feedback.</li></ul></div></section>
+  <section class="block"><h2>Starting at the base</h2><div class="panel glass prose"><p>I modelled the rotary base around a small drive pinion and a larger driven gear. The transparent CAD view shows the gear mesh and the available space inside the housing.</p></div></section>
+<section class="block"><h2>Electronics and next steps</h2><div class="panel glass prose"><p>I designed and soldered the power distribution board and worked on the battery, charging circuit and Bluetooth controls. Full assembly and load testing are still ahead. The payload and travel figures are design targets.</p></div></section>
+<section class="block" id="gallery-section"><h2>Gallery</h2><div class="gallery"><button class="shot" type="button"><img loading="lazy" src="../images/robot-arm/base.webp" alt="Transparent CAD view of the geared rotary base and drive pinion"></button></div></section>
 </main>
 
-<footer>© <span id="y"></span> Rusafi · University of Ottawa</footer>
+<footer>© <span id="y"></span> Rusafi Kamal · University of Ottawa</footer>
 <script src="../site.js" defer></script>
 </body>
 </html>

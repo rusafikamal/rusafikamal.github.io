@@ -1,67 +1,81 @@
 {
   "slug": "gooseneck-optimization",
   "card": {
-    "title": "Rear wing mount",
-    "meta": "uOttawa Formula SAE",
-    "summary": "I’m using topology optimization and FEA to reduce the mount’s weight while checking its strength.",
+    "title": "Formula SAE rear wing mount",
+    "meta": "Aerodynamics · 2026",
+    "summary": "I used topology optimization to reduce the modelled mass of a rear wing support by over 50% while keeping its mounting points.",
     "tags": [
-      "Topology optimization",
+      "SolidWorks",
       "FEA",
-      "SolidWorks"
+      "Topology optimization"
     ],
     "wide": false,
-    "cover": null
+    "cover": {
+      "path": "images/gooseneck-optimization/mount.webp",
+      "alt": "Gooseneck CAD model with ribbed cutouts and mounting holes"
+    }
   },
   "page": {
-    "title": "Gooseneck topology optimization",
-    "browser_title": "Gooseneck topology optimization – Rusafi",
-    "description": "Using SolidWorks topology optimization to take weight out of a gooseneck part without losing the strength it needs.",
-    "intro": "Using SolidWorks topology optimization to take weight out of a gooseneck part without losing the strength it needs.",
+    "title": "Formula SAE rear wing mount",
+    "browser_title": "Formula SAE rear wing mount · Rusafi Kamal",
+    "description": "I used topology optimization to reduce the modelled mass of a rear wing support by over 50% while keeping its mounting points.",
+    "intro": "I used topology optimization to reduce the modelled mass of a rear wing support by over 50% while keeping its mounting points.",
     "tags": [
-      "Topology optimization",
+      "SolidWorks",
       "FEA",
-      "SolidWorks"
+      "Topology optimization"
     ],
     "facts": [
       {
-        "label": "Context",
+        "label": "Team",
         "value": "uOttawa Formula SAE"
       },
       {
-        "label": "Status",
-        "value": "In progress"
+        "label": "Part",
+        "value": "Rear wing gooseneck"
       },
       {
-        "label": "Tools",
-        "value": "SolidWorks Simulation"
+        "label": "Result",
+        "value": "Over 50% less CAD mass"
       }
     ],
-    "cover": null,
+    "cover": {
+      "path": "images/gooseneck-optimization/mount.webp",
+      "alt": "Gooseneck CAD model with ribbed cutouts and mounting holes"
+    },
     "sections": [
       {
-        "title": "The problem",
+        "title": "Where the load enters",
         "paragraphs": [
-          "The gooseneck carries load, so any weight reduction has to leave it structurally sound."
+          "The rear wing loads pass through two curved supports to the chassis. A failed joint prompted a closer look at how those supports shared load. I kept the wing, chassis and crossmember interfaces fixed while exploring changes to the material between them."
         ],
         "bullets": []
       },
       {
-        "title": "What I did",
-        "paragraphs": [],
-        "bullets": [
-          "Set up topology optimization in SolidWorks to suggest weight-reducing cutouts",
-          "Checking each candidate design with FEA to confirm it keeps its structural integrity"
-        ]
+        "title": "From simulation to geometry",
+        "paragraphs": [
+          "I used SolidWorks Simulation to identify material that contributed less to the load path. I translated the study into a connected pattern of ribs and cutouts, keeping material around the fasteners and considering how the part could be fabricated."
+        ],
+        "bullets": []
       },
       {
-        "title": "Results",
-        "paragraphs": [],
-        "bullets": [
-          "Analysis is in progress. Results will be added here when it is complete."
-        ]
+        "title": "What the result means",
+        "paragraphs": [
+          "The mass comparison comes from the CAD models. The stress plot shows a local peak near a fastener in an earlier study. The redesigned support still needs its joint assumptions and performance checked before it can be treated as validated."
+        ],
+        "bullets": []
       }
     ],
-    "gallery": [],
+    "gallery": [
+      {
+        "path": "images/gooseneck-optimization/mount.webp",
+        "alt": "Gooseneck CAD model with ribbed cutouts and mounting holes"
+      },
+      {
+        "path": "images/gooseneck-optimization/stress.webp",
+        "alt": "Early von Mises stress study showing a local peak near a mounting hole"
+      }
+    ],
     "report": null
   }
 }

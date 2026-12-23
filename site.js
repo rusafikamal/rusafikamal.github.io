@@ -13,7 +13,7 @@ document.querySelectorAll('.glass').forEach(function(el){
 (function(){
   var nav=document.querySelector('nav'),lens=nav.querySelector('.lens');
   var links=[].slice.call(nav.querySelectorAll('a'));
-  var ids=['top','projects','skills','about','contact'];
+  var ids=links.map(function(link){return link.hash.slice(1)});
   var cur=nav.querySelector('[data-current]')||links[0],at=null,hover=false;
 
   // Refraction only where backdrop-filter accepts SVG filters (Chromium)
@@ -73,41 +73,41 @@ document.querySelectorAll('.glass').forEach(function(el){
   cur.classList.add('on');init();
 })();
 
-// Project gallery with lightbox
+// Native dialog provides focus containment and Escape handling.
 (function(){
-  var sec=document.getElementById('gallery-section');
-  if(!sec)return;
-  var lb,list,i,x0=0;
-  function live(){return [].slice.call(sec.querySelectorAll('.shot img'))}
-  addEventListener('load',function(){if(!live().length)sec.hidden=true});
+  const shots = Array.from(document.querySelectorAll('.shot'));
+  if (!shots.length) return;
+  const viewer = document.createElement('dialog');
+  viewer.className = 'viewer';
+  viewer.setAttribute('aria-label','Project photos');
+  viewer.innerHTML = '<button class="close">Close ×</button><img alt=""><p aria-live="polite"></p><div><button>Previous</button><button>Next</button></div>';
+  document.body.append(viewer);
+  const [close, previous, next] = viewer.querySelectorAll('button');
+  const photo = viewer.querySelector('img');
+  let index = 0, start;
   function show(n){
-    i=(n+list.length)%list.length;
-    var im=lb.querySelector('img');im.src=list[i].src;im.alt=list[i].alt;
+    index = (n + shots.length) % shots.length;
+    const source = shots[index].querySelector('img');
+    photo.src = source.src;
+    photo.alt = source.alt;
+    viewer.querySelector('p').textContent = source.alt;
   }
-  function close(){if(lb){lb.remove();lb=null;document.removeEventListener('keydown',key)}}
-  function key(e){
-    if(e.key==='Escape')close();
-    if(e.key==='ArrowLeft')show(i-1);
-    if(e.key==='ArrowRight')show(i+1);
-  }
-  function open(n){
-    list=live();
-    lb=document.createElement('div');lb.className='lb';
-    lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');lb.setAttribute('aria-label','Photo viewer');
-    lb.innerHTML='<img alt=""><button class="lbb x" type="button">Close</button><button class="lbb p" type="button">Previous</button><button class="lbb n" type="button">Next</button>';
-    document.body.appendChild(lb);show(n);
-    lb.addEventListener('click',function(e){
-      var c=e.target.classList;
-      if(c.contains('p'))show(i-1);
-      else if(c.contains('n'))show(i+1);
-      else if(c.contains('x')||e.target===lb)close();
-    });
-    lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
-    lb.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(d>0?i-1:i+1)});
-    document.addEventListener('keydown',key);
-  }
-  sec.addEventListener('click',function(e){
-    var b=e.target.closest('.shot');if(!b)return;
-    var im=b.querySelector('img');open(live().indexOf(im));
-  });
+  if (shots.length === 1) previous.parentElement.hidden = true;
+  shots.forEach((button,n) => button.addEventListener('click', () => {
+    show(n);
+    viewer.showModal();
+  }));
+  previous.onclick = () => show(index-1);
+  next.onclick = () => show(index+1);
+  close.onclick = () => viewer.close();
+  viewer.onclick = e => { if(e.target === viewer) viewer.close(); };
+  viewer.onkeydown = e => {
+    if(e.key === 'ArrowRight') show(index+1);
+    if(e.key === 'ArrowLeft') show(index-1);
+  };
+  viewer.ontouchstart = e => {start=e.touches[0].clientX;};
+  viewer.ontouchend = e => {
+    const delta = e.changedTouches[0].clientX - start;
+    if(Math.abs(delta)>50) show(index + (delta>0 ? -1 : 1));
+  };
 })();

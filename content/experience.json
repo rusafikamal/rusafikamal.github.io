@@ -1,34 +1,47 @@
 [
   {
-    "title": "Makerspace supervisor and trainer",
-    "dates": "Sep 2025 to Present",
-    "organization": "uOttawa Faculty of Engineering",
-    "bullets": [
-      "Trained and supported 1,200+ students in CAD, prototyping, and fabrication, including 80+ workshops on manufacturing methods",
-      "Repaired 10+ machines, including 3D printers, laser cutters, and milling machines",
-      "Supported 80+ mechanical and mechatronic projects and advised 100+ teams on DFM, material selection, and fabrication"
-    ],
-    "tags": [
-      "Supervision",
-      "Maintenance",
-      "Documentation",
-      "Training"
-    ]
+    "title": "Mechanical/Nuclear Engineering Student",
+    "organization": "Canadian Nuclear Laboratories · Chalk River, ON",
+    "dates": "Incoming · January 2027",
+    "bullets": [],
+    "tags": []
   },
   {
-    "title": "Bambu Lab uOttawa campus ambassador",
-    "dates": "May 2026 to Present",
-    "organization": "Bambu Lab",
+    "title": "Makerspace Supervisor & Trainer",
+    "organization": "University of Ottawa · Faculty of Engineering",
+    "dates": "Sep 2025 – Present",
     "bullets": [
-      "Host events on campus and train people to use Bambu Lab 3D printers",
-      "Handle outreach and light marketing for Bambu Lab at uOttawa",
-      "Act as the link between Bambu Lab and the campus community, keeping communication and relationships going"
+      "Trained and supported 1,200+ students and led 80+ workshops on design and fabrication.",
+      "Helped 100+ teams choose materials and manufacturing methods. Repaired 10+ machines and supported 80+ engineering projects."
     ],
-    "tags": [
-      "3D printing",
-      "Communication",
-      "Training",
-      "Outreach"
-    ]
+    "tags": []
+  },
+  {
+    "title": "Aerodynamics Team Member",
+    "organization": "uOttawa Formula SAE",
+    "dates": "May 2026 – Present",
+    "bullets": [
+      "Used AiM telemetry to trace front-wing contact to pitch under braking. A 39 mm increase in front ride height reduced contact incidents by about 80%.",
+      "Compared wing designs using ANSYS CFD and fabricated carbon fibre rear wing components."
+    ],
+    "tags": []
+  },
+  {
+    "title": "Campus Ambassador",
+    "organization": "Bambu Lab · University of Ottawa",
+    "dates": "May 2026 – Present",
+    "bullets": [
+      "Run campus demonstrations and help students set up and use Bambu Lab printers. At Design Day, I demonstrated CyberBrick and hosted a student giveaway."
+    ],
+    "tags": []
+  },
+  {
+    "title": "Manager of External Awareness",
+    "organization": "uOttawa Engineering Students’ Society",
+    "dates": "Sep 2025 – May 2026",
+    "bullets": [
+      "Introduced 90+ first-year engineering students to campus tools and resources. Reviewed 30+ applications for conference representation."
+    ],
+    "tags": []
   }
 ]
