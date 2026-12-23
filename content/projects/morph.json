@@ -1,0 +1,78 @@
+{
+  "slug": "morph",
+  "card": {
+    "title": "MORPH — An ESP32-Powered, Hackable Handheld Platform",
+    "meta": "Jul 2026 - Oct 2026",
+    "summary": "A customizable ESP32-powered handheld for embedded experimentation and running custom applications.",
+    "tags": [
+      "ESP32",
+      "Embedded",
+      "Hardware"
+    ],
+    "wide": false,
+    "cover": {
+      "path": "images/morph/Image (20).jpeg",
+      "alt": "ESP32 transit tracker"
+    }
+  },
+  "page": {
+    "title": "MORPH",
+    "browser_title": "ESP32 transit tracker – Rusafi",
+    "description": "A desk display that shows live OC Transpo arrivals for my commute.",
+    "intro": "An ESP32-Powered, Hackable Handheld Platform",
+    "tags": [
+      "ESP32",
+      "Embedded",
+      "Hardware"
+    ],
+    "facts": [
+      {
+        "label": "Context",
+        "value": "Personal project"
+      },
+      {
+        "label": "Tools",
+        "value": "ESP32, SolidWorks, ST7789 TFT Display, TP4056, DC-DC Buck Converter, Arduino IDE"
+      }
+    ],
+    "cover": null,
+    "sections": [
+      {
+        "title": "What I did",
+        "paragraphs": [],
+        "bullets": [
+          "Designed a custom enclosure to house the ESP32, TFT display, rotary encoder, buttons, and supporting electronics within a compact handheld form factor.",
+          "Developed an integrated rechargeable power system using a TP4056 charging module, DC-DC buck converter, and physical power switch.",
+          "Integrated the electronic components into a single enclosure, considering component placement, accessibility, and internal wiring.",
+          "Optimized display rendering to reduce flickering and improve responsiveness."
+        ]
+      },
+      {
+        "title": "Results",
+        "paragraphs": [],
+        "bullets": [
+          "MORPH has evolved into a functional handheld prototype that combines custom mechanical design, rechargeable power management, and interactive embedded software. The project has provided hands-on experience in integrating mechanical, electrical, and software systems into a compact device."
+        ]
+      }
+    ],
+    "gallery": [
+      {
+        "path": "images/morph/Image (24).jpeg",
+        "alt": "Morph, photo 1"
+      },
+      {
+        "path": "images/morph/Image (21).jpeg",
+        "alt": "Morph, photo 2"
+      },
+      {
+        "path": "images/morph/Image (27).jpeg",
+        "alt": "Morph, photo 3"
+      },
+      {
+        "path": "images/morph/Image (20).jpeg",
+        "alt": "Morph, photo 4"
+      }
+    ],
+    "report": null
+  }
+}

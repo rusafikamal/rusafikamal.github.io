@@ -1,0 +1,66 @@
+{
+  "slug": "robot-arm",
+  "card": {
+    "title": "3DOF robot arm",
+    "meta": "Jan 2026 - Present",
+    "summary": "A three-axis robot arm built around an ESP32 and controlled wirelessly over Bluetooth.",
+    "tags": [
+      "ESP32",
+      "Robotics",
+      "Embedded"
+    ],
+    "wide": false,
+    "cover": null
+  },
+  "page": {
+    "title": "3DOF robot arm",
+    "browser_title": "3DOF robot arm – Rusafi",
+    "description": "A three-axis robot arm built around an ESP32 and controlled wirelessly over Bluetooth.",
+    "intro": "A three-axis robot arm built around an ESP32 and controlled wirelessly over Bluetooth.",
+    "tags": [
+      "ESP32",
+      "Robotics",
+      "Embedded"
+    ],
+    "facts": [
+      {
+        "label": "Context",
+        "value": "Personal project"
+      },
+      {
+        "label": "Tools",
+        "value": "ESP32, MG90S servos, Dabble, perfboard"
+      }
+    ],
+    "cover": null,
+    "sections": [
+      {
+        "title": "The problem",
+        "paragraphs": [
+          "A small three-axis arm that moves reliably on battery power and can be driven wirelessly."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "What I did",
+        "paragraphs": [],
+        "bullets": [
+          "Chose and wired MG90S servos for the three joints",
+          "Designed the power system: a LiPo battery with a boost converter",
+          "Laid out the electronics on perfboard",
+          "Wrote firmware with Dabble Bluetooth control and a passive buzzer for audio feedback",
+          "Built and refined it iteratively through hands-on testing in a makerspace"
+        ]
+      },
+      {
+        "title": "Results",
+        "paragraphs": [],
+        "bullets": [
+          "A complete electronics and firmware package: servo drive, battery power, Bluetooth control, and buzzer feedback."
+        ]
+      }
+    ],
+    "gallery": [],
+    "report": null
+  }
+}

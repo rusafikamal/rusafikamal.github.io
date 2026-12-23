@@ -1,0 +1,66 @@
+{
+  "slug": "silicone-enclosure",
+  "card": {
+    "title": "Custom Silicone Sensor Enclosure",
+    "meta": "Makerspace | Client Project",
+    "summary": "Designed and fabricated a custom mold for casting a silicone enclosure to house a wearable sensor used for collecting human body movement data.",
+    "tags": [
+      "Silicone Casting",
+      "CAD",
+      "3D Printing"
+    ],
+    "wide": false,
+    "cover": null
+  },
+  "page": {
+    "title": "Custom Silicone Sensor Enclosure",
+    "browser_title": "Custom Silicone Sensor Enclosure",
+    "description": "A radar-style display of aircraft data, driven by an ESP32.",
+    "intro": "A client-based project focused on developing a custom silicone enclosure for a sensor used to collect human body movement data. The project involved translating the client's requirements into a manufacturable design through CAD modelling, 3D printing, and silicone casting.",
+    "tags": [
+      "Silicone Casting",
+      "CAD",
+      "3D Printing"
+    ],
+    "facts": [
+      {
+        "label": "Context",
+        "value": "Makerspace | Client Project"
+      },
+      {
+        "label": "Tools",
+        "value": "SolidWorks, 3D Printing, Silicone Casting"
+      }
+    ],
+    "cover": null,
+    "sections": [
+      {
+        "title": "The problem",
+        "paragraphs": [
+          "The client required a custom silicone enclosure to house a sensor used for collecting human body movement data. The enclosure needed to accommodate the sensor's geometry while providing a suitable form factor for its intended application."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "What I did",
+        "paragraphs": [],
+        "bullets": [
+          "Collaborated directly with the client to understand the sensor's dimensions, intended application, and enclosure requirements.",
+          "Developed a custom mold design in CAD to produce the silicone enclosure.",
+          "Prepared and 3D printed the mold for fabrication.",
+          "Carried out the silicone casting process to manufacture the enclosure.",
+          "Worked through the design and fabrication process to translate the client's requirements into a physical prototype."
+        ]
+      },
+      {
+        "title": "Results",
+        "paragraphs": [],
+        "bullets": [
+          "Developed and fabricated a custom silicone sensor enclosure through an integrated design and manufacturing process. The project provided practical experience in client communication, mold design, additive manufacturing, and silicone casting, while demonstrating how digital designs can be translated into functional physical components."
+        ]
+      }
+    ],
+    "gallery": [],
+    "report": null
+  }
+}

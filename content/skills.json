@@ -1,0 +1,39 @@
+[
+  {
+    "category": "CAD",
+    "skills": [
+      "SolidWorks",
+      "Fusion 360",
+      "AutoCAD",
+      "Onshape",
+      "CATIA V5"
+    ]
+  },
+  {
+    "category": "Engineering practice",
+    "skills": [
+      "GD&T",
+      "DFM",
+      "FEA",
+      "Telemetry analysis"
+    ]
+  },
+  {
+    "category": "Manufacturing",
+    "skills": [
+      "3D printing",
+      "CNC machining",
+      "Laser cutting"
+    ]
+  },
+  {
+    "category": "Programming and embedded",
+    "skills": [
+      "Python",
+      "MATLAB",
+      "Arduino",
+      "ESP32",
+      "Raspberry Pi"
+    ]
+  }
+]
