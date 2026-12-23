@@ -2,7 +2,7 @@
   "slug": "gooseneck-optimization",
   "card": {
     "title": "Formula SAE rear wing mount",
-    "meta": "Aerodynamics · 2026",
+    "meta": "Aerodynamics",
     "summary": "I used topology optimization to reduce the modelled mass of a rear wing support by over 50% while keeping its mounting points.",
     "tags": [
       "SolidWorks",
@@ -76,5 +76,7 @@
     ],
     "gallery": [],
     "report": null
-  }
+  },
+  "period": "Summer – Dec 2026",
+  "sort_month": "2026-12"
 }

@@ -2,7 +2,7 @@
   "slug": "morph",
   "card": {
     "title": "MORPH handheld",
-    "meta": "Personal build · 2026",
+    "meta": "Personal build",
     "summary": "I built a pocket-sized ESP32 device that switches between live Ottawa transit information and games.",
     "tags": [
       "ESP32",
@@ -26,10 +26,6 @@
       "Embedded systems"
     ],
     "facts": [
-      {
-        "label": "Build",
-        "value": "Jul – Oct 2026"
-      },
       {
         "label": "Display",
         "value": "240 × 320 TFT"
@@ -93,5 +89,7 @@
     ],
     "gallery": [],
     "report": null
-  }
+  },
+  "period": "Jul – Oct 2026",
+  "sort_month": "2026-10"
 }
