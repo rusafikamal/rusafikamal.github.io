@@ -140,18 +140,34 @@ def homepage(projects):
 </main>'''
 
 
+def figure(photo, cover=False):
+    if not photo:
+        return ""
+    caption = e(photo.get("caption") or photo["alt"])
+    image = img(photo, "../", attrs="" if cover else LAZY)
+    return (f'<figure><button class="shot" type="button" aria-haspopup="dialog">'
+            f'{image}</button><figcaption>{caption}</figcaption></figure>')
+
+
 def project_page(project):
     p = project["page"]
     facts = "".join(f'<div><dt>{e(f["label"])}</dt><dd>{e(f["value"])}</dd></div>' for f in p["facts"])
     sections = []
     for s in p["sections"]:
         body = "".join(para(t) for t in s["paragraphs"]) + bullets(s["bullets"])
-        sections.append(f'<section class="block"><h2>{e(s["title"])}</h2><div class="panel glass prose">{body}</div></section>')
+        photos = s.get("photos", [])
+        layout = " illustrated" if photos else ""
+        media = ""
+        if photos:
+            figures = "".join(figure(photo) for photo in photos)
+            media = f'<div class="illustrations">{figures}</div>'
+        sections.append(f'<section class="block"><div class="panel glass prose{layout}">'
+                        f'<div><h2>{e(s["title"])}</h2>{body}</div>{media}</div></section>')
     if p.get("source"):
         link = contact_link({"label": "View project on MakerRepo ↗", "url": p["source"]})
         sections.append(f'<div class="actions">{link}</div>')
     if p["gallery"]:
-        photos = "".join(f'<button class="shot" type="button">{img(photo, "../", attrs=LAZY)}</button>' for photo in p["gallery"])
+        photos = "".join(figure(photo) for photo in p["gallery"])
         sections.append(f'<section class="block" id="gallery-section"><h2>Gallery</h2><div class="gallery">{photos}</div></section>')
     if p["report"]:
         r = p["report"]
@@ -166,7 +182,7 @@ def project_page(project):
       <div class="stats">{chips(p["tags"])}</div>
       <dl class="facts">{facts}</dl>
     </div>
-    {img(p["cover"], "../", attrs='class="cover" ')}
+    {figure(p["cover"], cover=True)}
   </section>
   {chr(10).join(sections)}
 </main>'''

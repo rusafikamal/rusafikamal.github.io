@@ -41,7 +41,8 @@
     ],
     "cover": {
       "path": "images/skittles/machine.webp",
-      "alt": "Assembled sorter with hopper, clear frame and five collection drawers"
+      "alt": "Assembled sorter with hopper, clear frame and five collection drawers",
+      "caption": "The hopper feeds the disc. The chute below directs each Skittle into one of five drawers."
     },
     "sections": [
       {
@@ -59,46 +60,60 @@
         "bullets": []
       },
       {
-        "title": "Calibration and data collection",
+        "title": "Power electronics",
         "paragraphs": [
-          "I built a web interface to jog each servo in 0.5° or 5° steps, save drawer positions and capture sensor readings for each colour. The operation screen reports motion and infrared sensor states. It distinguishes counted releases from estimated cycles when the IR counter is off."
+          "I used the same power board layout in SkittleSort and my MORPH handheld. The switch and USB-C connector sit on the board alongside the voltage converter."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/skittles/power.webp",
+            "alt": "Power board with USB-C input and rocker switch",
+            "caption": "The USB-C input and rocker switch share a compact board."
+          },
+          {
+            "path": "images/morph/power.webp",
+            "alt": "Battery and regulator circuit shared with the MORPH build",
+            "caption": "Bench setup with the battery and voltage converter connected."
+          }
+        ]
       },
       {
-        "title": "Testing",
+        "title": "Servo and colour calibration",
         "paragraphs": [
+          "I built a web interface to jog each servo in 0.5° or 5° steps, save drawer positions and capture sensor readings for each colour."
+        ],
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/skittles/servo.webp",
+            "alt": "Manual servo controls and saved disc positions",
+            "caption": "Half-degree adjustments let me line up the disc with the colour sensor."
+          },
+          {
+            "path": "images/skittles/colour.webp",
+            "alt": "Colour references and live red, green, blue and clear readings",
+            "caption": "Each known colour gets a reference reading from the sensor."
+          }
+        ]
+      },
+      {
+        "title": "Operation and testing",
+        "paragraphs": [
+          "The operation screen reports motion and infrared sensor states. It distinguishes counted releases from estimated cycles when the IR counter is off.",
           "In a one-bag trial the prototype took about 15 seconds per piece. The test exposed a source of interference from the infrared LED and showed where the drawers needed better alignment."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/skittles/operation.webp",
+            "alt": "Operation screen with sensor status and event counts",
+            "caption": "The app shows which sensors are active and counts releases or estimated cycles."
+          }
+        ]
       }
     ],
-    "gallery": [
-      {
-        "path": "images/skittles/machine.webp",
-        "alt": "Assembled sorter with hopper, clear frame and five collection drawers"
-      },
-      {
-        "path": "images/skittles/power.webp",
-        "alt": "Power board with USB-C input and rocker switch"
-      },
-      {
-        "path": "images/morph/power.webp",
-        "alt": "Battery and regulator circuit shared with the MORPH build"
-      },
-      {
-        "path": "images/skittles/operation.webp",
-        "alt": "Operation screen with sensor status and event counts"
-      },
-      {
-        "path": "images/skittles/servo.webp",
-        "alt": "Manual servo controls and saved disc positions"
-      },
-      {
-        "path": "images/skittles/colour.webp",
-        "alt": "Colour references and live red, green, blue and clear readings"
-      }
-    ],
+    "gallery": [],
     "report": null
   }
 }

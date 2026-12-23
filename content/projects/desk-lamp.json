@@ -37,42 +37,45 @@
     ],
     "cover": {
       "path": "images/desk-lamp/full.webp",
-      "alt": "Complete articulated lamp model with spring-supported arms"
+      "alt": "Complete articulated lamp model with spring-supported arms",
+      "caption": "The complete 1:1 lamp assembly, including the paired springs and pivot hardware."
     },
     "sections": [
       {
-        "title": "Modelling the assembly",
+        "title": "How the arms pivot",
         "paragraphs": [
           "I recreated the lamp component by component, from the base and paired links to the shade. The spring hooks, small brackets and fasteners show how the moving parts fit together."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/desk-lamp/base.webp",
+            "alt": "Twin extension springs and lower pivot bracket",
+            "caption": "Two extension springs run from the lower bracket to the arm."
+          },
+          {
+            "path": "images/desk-lamp/joint.webp",
+            "alt": "Upper linkage, pivot and spring anchors",
+            "caption": "The upper pivot connects the paired links beside the spring anchors."
+          }
+        ]
       },
       {
         "title": "Documenting the parts",
         "paragraphs": [
           "I prepared dimensioned front and side views and an exploded view. Numbered callouts connect each part to its entry in the bill of materials."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/desk-lamp/drawing.webp",
+            "alt": "Dimensioned drawing, exploded assembly and bill of materials",
+            "caption": "Numbered callouts in the exploded view correspond to the parts list."
+          }
+        ]
       }
     ],
-    "gallery": [
-      {
-        "path": "images/desk-lamp/full.webp",
-        "alt": "Complete articulated lamp model with spring-supported arms"
-      },
-      {
-        "path": "images/desk-lamp/drawing.webp",
-        "alt": "Dimensioned drawing, exploded assembly and bill of materials"
-      },
-      {
-        "path": "images/desk-lamp/base.webp",
-        "alt": "Twin extension springs and lower pivot bracket"
-      },
-      {
-        "path": "images/desk-lamp/joint.webp",
-        "alt": "Upper linkage, pivot and spring anchors"
-      }
-    ],
+    "gallery": [],
     "report": null
   }
 }

@@ -41,7 +41,8 @@
     ],
     "cover": {
       "path": "images/omega/demo.webp",
-      "alt": "Omega demonstration booth with the software running on two laptops"
+      "alt": "Omega demonstration booth with the software running on two laptops",
+      "caption": "Our Design Day booth demonstrated the software for the proposed glasses."
     },
     "sections": [
       {
@@ -66,12 +67,7 @@
         "bullets": []
       }
     ],
-    "gallery": [
-      {
-        "path": "images/omega/demo.webp",
-        "alt": "Omega demonstration booth with the software running on two laptops"
-      }
-    ],
+    "gallery": [],
     "report": null,
     "source": "https://makerepo.com/RusafiK/2117.omega-smart-glass-assistance-by-team-dismiss"
   }

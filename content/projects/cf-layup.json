@@ -41,7 +41,8 @@
     ],
     "cover": {
       "path": "images/cf-layup/view-1.webp",
-      "alt": "CAD assembly of the winding frame and spool"
+      "alt": "CAD assembly of the winding frame and spool",
+      "caption": "The spool sits between the supports of the winding frame."
     },
     "sections": [
       {
@@ -49,14 +50,28 @@
         "paragraphs": [
           "I designed a vertical follower that rides against the growing spool. A spring keeps the follower in contact, turning a change in spool diameter into a displacement."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/cf-layup/view-2.webp",
+            "alt": "CAD views comparing loading and stopping positions",
+            "caption": "The two positions show the transition from winding to stopping."
+          }
+        ]
       },
       {
         "title": "Interrupting power",
         "paragraphs": [
           "At the target diameter, a snap-action trip arm moves a dual-bearing shifter fork. The fork disengages an interlocking dog clutch, interrupting torque transfer to the spool."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/cf-layup/view-3.webp",
+            "alt": "Motor, drivetrain and mechanical linkage",
+            "caption": "The mechanical linkage interrupts the drive between the motor and spool."
+          }
+        ]
       },
       {
         "title": "Design analysis",
@@ -66,20 +81,7 @@
         "bullets": []
       }
     ],
-    "gallery": [
-      {
-        "path": "images/cf-layup/view-1.webp",
-        "alt": "CAD assembly of the winding frame and spool"
-      },
-      {
-        "path": "images/cf-layup/view-2.webp",
-        "alt": "CAD views comparing loading and stopping positions"
-      },
-      {
-        "path": "images/cf-layup/view-3.webp",
-        "alt": "Motor, drivetrain and mechanical linkage"
-      }
-    ],
+    "gallery": [],
     "report": null
   }
 }

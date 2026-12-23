@@ -37,76 +37,97 @@
     ],
     "cover": {
       "path": "images/maintenance/hotend.webp",
-      "alt": "FLSUN printhead with the cooling fan and wiring exposed"
+      "alt": "FLSUN printhead with the cooling fan and wiring exposed",
+      "caption": "The FLSUN printhead with the cooling fan and wiring exposed."
     },
     "sections": [
       {
-        "title": "3D printer maintenance",
+        "title": "FLSUN printhead and wiring",
         "paragraphs": [
-          "I worked on FLSUN delta printers and Ultimaker machines. The photos show the toolhead removed for inspection, exposed wiring and a dismantled feeder with filament debris around the drive components."
+          "I worked on the delta printer’s toolhead both on the machine and at the bench. Removing the assembly gave me access to the fan, connectors and wiring."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/maintenance/delta.webp",
+            "alt": "Delta printer with the toolhead wiring accessible",
+            "caption": "The delta arms hold the toolhead above the circular print bed."
+          },
+          {
+            "path": "images/maintenance/toolhead.webp",
+            "alt": "V400 toolhead removed for bench work",
+            "caption": "Removing the V400 toolhead made its wiring easier to inspect."
+          }
+        ]
+      },
+      {
+        "title": "Ultimaker filament feeders",
+        "paragraphs": [
+          "When I opened the feeder, I found a pile of ground filament around the drive mechanism. The close-up shows the parts laid out for cleaning."
+        ],
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/maintenance/fleet.webp",
+            "alt": "Ultimaker printers at the Makerspace workbench",
+            "caption": "The feeders sit on the backs of the Makerspace’s Ultimaker printers."
+          },
+          {
+            "path": "images/maintenance/feeder.webp",
+            "alt": "Ultimaker feeder parts and accumulated filament debris",
+            "caption": "Filament debris collected around the feeder’s drive components."
+          }
+        ]
       },
       {
         "title": "PCB milling",
         "paragraphs": [
           "I investigated issues with the Makerspace’s S104 PCB milling machine and documented the troubleshooting process for other staff. My broader maintenance work also includes laser cutters."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/maintenance/mill.webp",
+            "alt": "S104 PCB mill and its tool rack",
+            "caption": "The S104 milling head sits above the tool rack and circuit board."
+          }
+        ]
       },
       {
-        "title": "Client collaboration",
+        "title": "Casting a silicone sensor case",
         "paragraphs": [
-          "A client needed a silicone enclosure for a wearable motion sensor. I translated the sensor dimensions into a CAD model, printed the mould and cast the flexible housing. The two halves of the mould and the finished cast are shown together below."
+          "A client needed a silicone enclosure for a wearable motion sensor. I translated the sensor dimensions into a CAD model, printed the mould and cast the flexible housing."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/maintenance/mould.webp",
+            "alt": "Printed mould and teal silicone motion-sensor housing",
+            "caption": "The white mould forms the curved pocket in the teal silicone housing."
+          }
+        ]
       },
       {
         "title": "Personal and client electronics",
         "paragraphs": [
           "Outside the Makerspace, I also work on smaller devices. The open electronic device and quadcopter show how I access the circuit boards, wiring and mechanical assemblies during troubleshooting."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/maintenance/electronics.webp",
+            "alt": "Consumer electronics enclosure opened for inspection",
+            "caption": "Opening the case exposes the circuit board and speaker connections."
+          },
+          {
+            "path": "images/maintenance/drone.webp",
+            "alt": "Quadcopter with the housing removed to expose the wiring",
+            "caption": "The drone’s central housing opens to reveal the wiring to each arm."
+          }
+        ]
       }
     ],
-    "gallery": [
-      {
-        "path": "images/maintenance/hotend.webp",
-        "alt": "FLSUN printhead with the cooling fan and wiring exposed"
-      },
-      {
-        "path": "images/maintenance/toolhead.webp",
-        "alt": "V400 toolhead removed for bench work"
-      },
-      {
-        "path": "images/maintenance/delta.webp",
-        "alt": "Delta printer with the toolhead wiring accessible"
-      },
-      {
-        "path": "images/maintenance/feeder.webp",
-        "alt": "Ultimaker feeder parts and accumulated filament debris"
-      },
-      {
-        "path": "images/maintenance/fleet.webp",
-        "alt": "Ultimaker printers at the Makerspace workbench"
-      },
-      {
-        "path": "images/maintenance/mill.webp",
-        "alt": "S104 PCB mill and its tool rack"
-      },
-      {
-        "path": "images/maintenance/mould.webp",
-        "alt": "Printed mould and teal silicone motion-sensor housing"
-      },
-      {
-        "path": "images/maintenance/electronics.webp",
-        "alt": "Consumer electronics enclosure opened for inspection"
-      },
-      {
-        "path": "images/maintenance/drone.webp",
-        "alt": "Quadcopter with the housing removed to expose the wiring"
-      }
-    ],
+    "gallery": [],
     "report": null
   }
 }
