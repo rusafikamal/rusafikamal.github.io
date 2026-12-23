@@ -1,15 +1,13 @@
 {
   "slug": "omega",
   "card": {
-    "title": "Omega Glasses — AI-Powered Assistive Vision System",
+    "title": "Omega smart glasses",
     "meta": "Sep 2024 - Dec 2024",
-    "summary": "A computer vision-based assistive technology for visually impaired individuals.",
+    "summary": "I led a four-person team building a vision prototype that identifies obstacles and gives spoken alerts.",
     "tags": [
       "Python",
       "OpenCV",
-      "YOLOv5",
-      "Visual Studio",
-      "Speech Recognition"
+      "YOLOv5"
     ],
     "wide": false,
     "cover": null

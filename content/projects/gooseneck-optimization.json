@@ -1,9 +1,9 @@
 {
   "slug": "gooseneck-optimization",
   "card": {
-    "title": "Gooseneck topology optimization",
+    "title": "Rear wing mount",
     "meta": "uOttawa Formula SAE",
-    "summary": "Using SolidWorks topology optimization to take weight out of a gooseneck part without losing the strength it needs.",
+    "summary": "I’m using topology optimization and FEA to reduce the mount’s weight while checking its strength.",
     "tags": [
       "Topology optimization",
       "FEA",

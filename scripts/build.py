@@ -102,13 +102,13 @@ def homepage(projects):
       <div class="stats">{chips(h["chips"])}</div>
     </div>
   </section>
-  <section id="experience">
-    <h2>Experience</h2>
-    {''.join(role(r) for r in read("experience.json"))}
-  </section>
   <section id="projects">
     <h2>Projects</h2>
     <div class="grid">{''.join(project_card(p) for p in projects)}</div>
+  </section>
+  <section id="experience">
+    <h2>Experience</h2>
+    {''.join(role(r) for r in read("experience.json"))}
   </section>
   <section id="skills">
     <h2>Skills</h2>

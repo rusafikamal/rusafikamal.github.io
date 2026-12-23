@@ -2,6 +2,7 @@ var yEl=document.getElementById('y');if(yEl)yEl.textContent=new Date().getFullYe
 // Light that follows the pointer across each glass surface
 document.querySelectorAll('.glass').forEach(function(el){
   el.addEventListener('pointermove', function(e){
+    if(e.pointerType!=='mouse'||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
     var r = el.getBoundingClientRect();
     el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
     el.style.setProperty('--my', (e.clientY - r.top) + 'px');
@@ -35,11 +36,6 @@ document.querySelectorAll('.glass').forEach(function(el){
     lens.style.left=a.offsetLeft+'px';
     lens.style.width=a.offsetWidth+'px';
     size(a.offsetWidth,lens.offsetHeight||40);
-    if (!instant && matchMedia('(hover: hover) and (pointer: fine)').matches) {
-      lens.classList.remove('squish');
-      void lens.offsetWidth;
-      lens.classList.add('squish');
-    }
     at=a;
   }
   function init(){
@@ -50,10 +46,10 @@ document.querySelectorAll('.glass').forEach(function(el){
     if(a===cur)return;
     cur.classList.remove('on');cur=a;cur.classList.add('on');
     if(!hover)place(cur);
-    if(nav.scrollWidth>nav.clientWidth)nav.scrollTo({left:a.offsetLeft-24,behavior:'smooth'});
+    if(nav.scrollWidth>nav.clientWidth)nav.scrollTo({left:a.offsetLeft-24,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
   }
   links.forEach(function(a){
-    a.addEventListener('pointerenter',function(){hover=true;place(a)});
+    a.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){hover=true;place(a)}});
     a.addEventListener('focus',function(){place(a)});
     a.addEventListener('click',function(){setCur(a)});
   });
@@ -75,80 +71,6 @@ document.querySelectorAll('.glass').forEach(function(el){
   window.addEventListener('resize',init);
   window.addEventListener('load',function(){init();if(home)spy()});
   cur.classList.add('on');init();
-})();
-
-// Cursor halo, smooth scroll, and parallax (mouse and trackpad devices only)
-(function(){
-  if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
-  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  var root=document.documentElement;
-  var halo=document.createElement('div');halo.className='halo';halo.innerHTML='<i></i>';
-  var dot=document.createElement('div');dot.className='dot';
-  document.body.appendChild(halo);document.body.appendChild(dot);
-
-  var mx=innerWidth/2,my=innerHeight/2,hx=mx,hy=my,sx=0,sy=0,seen=false,k=reduce?1:.16;
-  var flow=document.getElementById('flowg'),wing=document.getElementById('wingp'),hero=document.querySelector('.hero-card');
-
-  addEventListener('pointermove',function(e){
-    mx=e.clientX;my=e.clientY;
-    if(!seen){seen=true;hx=mx;hy=my;root.classList.add('fx')}
-    halo.classList.add('on');dot.classList.add('on');
-    var t=e.target.closest&&e.target.closest('a,button,.card');
-    halo.classList.toggle('hot',!!t);
-  },{passive:true});
-  root.addEventListener('mouseleave',function(){halo.classList.remove('on');dot.classList.remove('on')});
-  addEventListener('pointerdown',function(){halo.classList.add('down')});
-  addEventListener('pointerup',function(){halo.classList.remove('down')});
-
-  function frame(){
-    hx+=(mx-hx)*k;hy+=(my-hy)*k;
-    dot.style.transform='translate3d('+mx+'px,'+my+'px,0) translate(-50%,-50%)';
-    halo.style.transform='translate3d('+hx+'px,'+hy+'px,0) translate(-50%,-50%)';
-    if(!reduce){
-      sx+=((mx/innerWidth-.5)-sx)*.06;sy+=((my/innerHeight-.5)-sy)*.06;
-      var y=Math.min(scrollY,1400);
-      flow.style.transform='translate('+(-sx*20)+'px,'+(-y*.07-sy*16)+'px)';
-      wing.style.transform='translate('+(sx*40)+'px,'+(-y*.10+sy*26)+'px)';
-      if(hero&&hero.getBoundingClientRect().bottom>0){
-        hero.style.transform='perspective(1000px) rotateY('+(sx*3)+'deg) rotateX('+(-sy*3)+'deg)';
-      }
-    }
-    requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
-
-  if(reduce)return;
-  // Inertial smooth scrolling
-  root.classList.add('smooth');
-  var cur=scrollY,target=scrollY,run=false;
-  function max(){return root.scrollHeight-innerHeight}
-  function go(){
-    cur+=(target-cur)*.09;
-    if(Math.abs(target-cur)<.4){cur=target;run=false}
-    scrollTo(0,cur);
-    if(run)requestAnimationFrame(go);
-  }
-  function start(){if(!run){run=true;requestAnimationFrame(go)}}
-  addEventListener('wheel',function(e){
-    if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
-    e.preventDefault();
-    if(!run){cur=target=scrollY}
-    var d=e.deltaMode===1?e.deltaY*32:e.deltaMode===2?e.deltaY*innerHeight:e.deltaY;
-    target=Math.max(0,Math.min(max(),target+d));
-    start();
-  },{passive:false});
-  addEventListener('scroll',function(){if(!run){cur=target=scrollY}},{passive:true});
-  document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[href^="#"]');
-    if(!a)return;
-    var h=a.getAttribute('href'),el=document.getElementById(h.slice(1));
-    if(!el)return;
-    e.preventDefault();
-    cur=scrollY;
-    target=h==='#top'?0:Math.max(0,Math.min(max(),el.getBoundingClientRect().top+scrollY-90));
-    start();
-    history.replaceState(null,'',h);
-  });
 })();
 
 // Project gallery with lightbox

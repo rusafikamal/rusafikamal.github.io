@@ -1,9 +1,9 @@
 {
   "slug": "silicone-enclosure",
   "card": {
-    "title": "Custom Silicone Sensor Enclosure",
+    "title": "Wearable sensor enclosure",
     "meta": "Makerspace | Client Project",
-    "summary": "Designed and fabricated a custom mold for casting a silicone enclosure to house a wearable sensor used for collecting human body movement data.",
+    "summary": "I designed and 3D printed a mould, then cast a silicone housing for a client’s motion sensor.",
     "tags": [
       "Silicone Casting",
       "CAD",

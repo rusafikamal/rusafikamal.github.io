@@ -1,9 +1,9 @@
 {
   "slug": "robot-arm",
   "card": {
-    "title": "3DOF robot arm",
+    "title": "Three-axis robot arm",
     "meta": "Jan 2026 - Present",
-    "summary": "A three-axis robot arm built around an ESP32 and controlled wirelessly over Bluetooth.",
+    "summary": "I wired three servos and wrote firmware for a battery-powered arm controlled over Bluetooth.",
     "tags": [
       "ESP32",
       "Robotics",

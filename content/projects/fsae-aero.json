@@ -1,9 +1,9 @@
 {
   "slug": "fsae-aero",
   "card": {
-    "title": "uOttawa Formula SAE Aerodynamics Team-member",
+    "title": "Formula SAE aerodynamics",
     "meta": "May 2026 - Present",
-    "summary": "Using data logger telemetry to find out why the car’s front wing and splitter kept touching the ground, then fixing it with a ride height change.",
+    "summary": "Telemetry traced front-wing contact to braking. Raising the front ride height by 39 mm reduced incidents by about 80%.",
     "tags": [
       "Telemetry",
       "Aerodynamics",

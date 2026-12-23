@@ -1,9 +1,9 @@
 {
   "slug": "cf-layup",
   "card": {
-    "title": "3D Topology Optimization Manufacturing: Automated CF Layup System",
+    "title": "Automated carbon fibre layup",
     "meta": "Jan 2026 - May 2026",
-    "summary": "Passive Mechanical Feedback & Drivetrain Control",
+    "summary": "I designed a mechanical clutch that disengages the drivetrain when the spool reaches 25 mm in diameter.",
     "tags": [
       "CAD",
       "Mechanical Design",
@@ -12,7 +12,7 @@
     "wide": false,
     "cover": {
       "path": "images/cf-layup/Img 3.png",
-      "alt": "3DOF robot arm"
+      "alt": "CAD model of the carbon fibre layup mechanism"
     }
   },
   "page": {
