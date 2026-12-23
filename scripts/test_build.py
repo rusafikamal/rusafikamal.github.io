@@ -54,6 +54,18 @@ class BuildTests(unittest.TestCase):
             self.assertNotEqual(run("--check").returncode, 0)
             self.assertEqual(run().returncode, 0)
             self.assertIn("Updated description", (root / "index.html").read_text())
+            def set_month(month):
+                p["sort_month"] = month
+                (root / "content/projects/test-project.json").write_text(json.dumps(p))
+
+            for month, position in [("2099-12", 0), ("1900-01", -1)]:
+                set_month(month)
+                self.assertEqual(run().returncode, 0)
+                cards = (root / "index.html").read_text().split('data-project="')[1:]
+                self.assertTrue(cards[position].startswith('test-project"'))
+            set_month("2026-13")
+            self.assertNotEqual(run().returncode, 0)
+            set_month("1900-01")
             image.unlink()
             self.assertNotEqual(run("--check").returncode, 0)
 

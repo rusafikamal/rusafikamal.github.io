@@ -58,7 +58,7 @@ def project_card(project):
     return f'''<a class="card glass{wide}" data-project="{project['slug']}" href="projects/{project["slug"]}.html">
         {img(c["cover"], attrs='loading="lazy" ')}
         <h3>{e(c["title"])}</h3>
-        <span class="meta">{e(c["meta"])}</span>
+        <span class="meta">{e(c["meta"])} · {e(project["period"])}</span>
         {para(c["summary"])}
         <div class="tags">{chips(c["tags"])}</div>
         <span class="more">View project</span>
@@ -151,7 +151,8 @@ def figure(photo, cover=False):
 
 def project_page(project):
     p = project["page"]
-    facts = "".join(f'<div><dt>{e(f["label"])}</dt><dd>{e(f["value"])}</dd></div>' for f in p["facts"])
+    details = [{"label": "Period", "value": project["period"]}, *p["facts"]]
+    facts = "".join(f'<div><dt>{e(f["label"])}</dt><dd>{e(f["value"])}</dd></div>' for f in details)
     sections = []
     for s in p["sections"]:
         body = "".join(para(t) for t in s["paragraphs"]) + bullets(s["bullets"])
@@ -208,7 +209,14 @@ def build(check=False):
         p = read(f"projects/{slug}.json")
         if p["slug"] != slug or type(p["card"]["wide"]) is not bool:
             raise ValueError(f"Invalid slug or wide flag: {slug}")
+        month = p.get("sort_month")
+        if not isinstance(month, str) or not re.fullmatch(r"[0-9]{4}-(0[1-9]|1[0-2])", month):
+            raise ValueError(f"Invalid sort_month for {slug}, expected YYYY-MM")
+        if not e(p.get("period")).strip():
+            raise ValueError(f"Missing period for {slug}")
         projects.append(p)
+    # Stable sorting preserves the configured order within each month.
+    projects.sort(key=lambda project: project["sort_month"], reverse=True)
     outputs = {"index.html": render("home.html", homepage(projects))}
     for p in projects:
         outputs[f'projects/{p["slug"]}.html'] = render("project.html", project_page(p), p["page"]["browser_title"], p["page"]["description"])

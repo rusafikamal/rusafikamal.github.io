@@ -2,7 +2,7 @@
   "slug": "robot-arm",
   "card": {
     "title": "Three-axis robotic arm",
-    "meta": "In development · 2026",
+    "meta": "In development",
     "summary": "I’m developing a battery-powered robotic arm with a geared rotary base and Bluetooth control.",
     "tags": [
       "Robotics",
@@ -62,5 +62,7 @@
     ],
     "gallery": [],
     "report": null
-  }
+  },
+  "period": "May 2026 – Present",
+  "sort_month": "2026-05"
 }

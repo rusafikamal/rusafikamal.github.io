@@ -2,7 +2,7 @@
   "slug": "skittles",
   "card": {
     "title": "SkittleSort",
-    "meta": "Mechatronics · 2026",
+    "meta": "Mechatronics",
     "summary": "A colour sorter with a geared feed disc, five drawers and a web app for calibrating the machine from a phone.",
     "tags": [
       "ESP32",
@@ -26,10 +26,6 @@
       "3D printing"
     ],
     "facts": [
-      {
-        "label": "Build",
-        "value": "Nov – Dec 2026"
-      },
       {
         "label": "Sorting cycle",
         "value": "About 15 s per piece"
@@ -115,5 +111,7 @@
     ],
     "gallery": [],
     "report": null
-  }
+  },
+  "period": "Nov – Dec 2026",
+  "sort_month": "2026-12"
 }

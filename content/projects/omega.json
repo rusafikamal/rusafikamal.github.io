@@ -2,7 +2,7 @@
   "slug": "omega",
   "card": {
     "title": "Omega smart glasses",
-    "meta": "Software concept · 2024",
+    "meta": "Software concept",
     "summary": "I led a four-person mechanical engineering team in building a software prototype for hands-free obstacle detection and audio cues.",
     "tags": [
       "Python",
@@ -70,5 +70,7 @@
     "gallery": [],
     "report": null,
     "source": "https://makerepo.com/RusafiK/2117.omega-smart-glass-assistance-by-team-dismiss"
-  }
+  },
+  "period": "Sep – Dec 2024",
+  "sort_month": "2024-12"
 }
