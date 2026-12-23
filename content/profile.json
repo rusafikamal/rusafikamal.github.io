@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "title": "Hi! I’m Rusafi",
+    "description": "a Mechanical Engineering student at the University of Ottawa with a strong interest in mechanical design, manufacturing, and hands-on prototyping. I enjoy building systems that combine mechanical and electrical components, with experience in CAD, fabrication, and iterative design through projects in automation and assistive technology. My recent work includes developing an automated sorting system and designing a carbon fiber layup mechanism, as well as a computer vision-based smart glasses prototype to support individuals with visual impairments.",
+    "chips": [
+      "BASc Mechanical Engineering (Co-op)",
+      "Graduating 2029",
+      "Formula SAE aerodynamics"
+    ]
+  },
+  "about": {
+    "background": "I study mechanical engineering at the University of Ottawa and learn best by building. On campus I supervise and train others in the Faculty of Engineering Makerspace, and I'm the Bambu Lab Campus Ambassador there.",
+    "current": "Working on aerodynamics with the Formula SAE team and looking for co-op roles in design, testing, or manufacturing.",
+    "resume": "resume/rusafi-resume.pdf"
+  },
+  "contact": {
+    "title": "Let's work together",
+    "description": "I'm open to co-op placements and engineering project collaborations.",
+    "links": [
+      {
+        "label": "Email me",
+        "url": "mailto:rkama064@uottawa.ca"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/rusafi-kamal"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/rusafikamal"
+      }
+    ]
+  }
+}

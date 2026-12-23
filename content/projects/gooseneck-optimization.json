@@ -1,0 +1,67 @@
+{
+  "slug": "gooseneck-optimization",
+  "card": {
+    "title": "Gooseneck topology optimization",
+    "meta": "uOttawa Formula SAE",
+    "summary": "Using SolidWorks topology optimization to take weight out of a gooseneck part without losing the strength it needs.",
+    "tags": [
+      "Topology optimization",
+      "FEA",
+      "SolidWorks"
+    ],
+    "wide": false,
+    "cover": null
+  },
+  "page": {
+    "title": "Gooseneck topology optimization",
+    "browser_title": "Gooseneck topology optimization – Rusafi",
+    "description": "Using SolidWorks topology optimization to take weight out of a gooseneck part without losing the strength it needs.",
+    "intro": "Using SolidWorks topology optimization to take weight out of a gooseneck part without losing the strength it needs.",
+    "tags": [
+      "Topology optimization",
+      "FEA",
+      "SolidWorks"
+    ],
+    "facts": [
+      {
+        "label": "Context",
+        "value": "uOttawa Formula SAE"
+      },
+      {
+        "label": "Status",
+        "value": "In progress"
+      },
+      {
+        "label": "Tools",
+        "value": "SolidWorks Simulation"
+      }
+    ],
+    "cover": null,
+    "sections": [
+      {
+        "title": "The problem",
+        "paragraphs": [
+          "The gooseneck carries load, so any weight reduction has to leave it structurally sound."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "What I did",
+        "paragraphs": [],
+        "bullets": [
+          "Set up topology optimization in SolidWorks to suggest weight-reducing cutouts",
+          "Checking each candidate design with FEA to confirm it keeps its structural integrity"
+        ]
+      },
+      {
+        "title": "Results",
+        "paragraphs": [],
+        "bullets": [
+          "Analysis is in progress. Results will be added here when it is complete."
+        ]
+      }
+    ],
+    "gallery": [],
+    "report": null
+  }
+}
