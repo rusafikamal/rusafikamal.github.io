@@ -228,3 +228,27 @@ h2{font-size:clamp(1.7rem,3vw,2.15rem);line-height:1.2;margin-bottom:24px}
 }
 .card:is([data-project="skittles"],[data-project="morph"],[data-project="omega"]) img{object-fit:contain;background:linear-gradient(110deg,#0b172c,#203955)}
 .phero>*{min-width:0}
+
+/* Keep the explanation and supporting views in one panel. */
+.illustrated,.illustrations{display:grid;align-items:start;gap:20px}
+.illustrated{grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:32px}
+.illustrations{grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:14px}
+figure{min-width:0}
+figcaption{font-size:.91rem;line-height:1.48;color:var(--ink-2);margin:10px 4px 0}
+.block{padding-top:24px}
+.block .panel h2{color:var(--ink)}
+.phero figure{align-self:center}
+figure .shot{display:block;position:relative;cursor:zoom-in;aspect-ratio:auto;max-height:none;box-shadow:none}
+figure .shot img{height:auto;max-height:390px}
+.phero .shot img{max-height:480px}
+.shot::after{content:"⤢";position:absolute;right:9px;bottom:9px;padding:2px 8px;border-radius:12px;background:#071225dc;color:white;font-size:18px}
+.viewer p{max-width:min(65ch,85vw)}
+@media(max-width:880px){
+ .illustrated{grid-template-columns:1fr;gap:18px}
+ .illustrations{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .illustrations figure:only-child{grid-column:1/-1}
+}
+@media(max-width:540px){
+ .illustrations{grid-template-columns:1fr}
+ figure .shot img{max-height:340px}
+}

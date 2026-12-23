@@ -26,3 +26,5 @@ Do not edit generated `index.html` or `projects/*.html` manually. They remain co
 The build rejects missing referenced photos, reports and resumes; invalid asset paths; mismatched or duplicate project slugs; and stale generated pages. `--check` also rejects stale HTML. The integration test creates a temporary project, checks a missing image fails, supplies a PNG, updates existing content, and verifies generated links and escaping.
 
 Existing unavailable legacy placeholder photos and hidden reports were omitted from the migration instead of adding fake images. Actual existing media files and project URLs were left untouched. For new work, use only material approved for publication; do not publish confidential workplace or client information.
+
+For contextual photos, add a photos array to the relevant page.sections entry. Each photo has path, alt and caption. Explain the engineering detail in the caption. The cover accepts the same fields. Keep page.gallery for extra photos only. The viewer follows page order.

@@ -90,7 +90,8 @@ document.querySelectorAll('.glass').forEach(function(el){
     const source = shots[index].querySelector('img');
     photo.src = source.src;
     photo.alt = source.alt;
-    viewer.querySelector('p').textContent = source.alt;
+    const caption = source.closest('figure')?.querySelector('figcaption');
+    viewer.querySelector('p').textContent = caption?.textContent || source.alt;
   }
   if (shots.length === 1) previous.parentElement.hidden = true;
   shots.forEach((button,n) => button.addEventListener('click', () => {

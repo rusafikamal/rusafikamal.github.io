@@ -41,7 +41,8 @@
     ],
     "cover": {
       "path": "images/morph/view-27.webp",
-      "alt": "MORPH handheld with the application menu on screen"
+      "alt": "MORPH handheld with the application menu on screen",
+      "caption": "The rotary encoder below the screen controls the application menu."
     },
     "sections": [
       {
@@ -49,14 +50,38 @@
         "paragraphs": [
           "I wanted a transit tracker I could also use as a handheld console. I modelled a case around the display, encoder, buttons and battery, then iterated on the openings and internal clearances."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/morph/view-20.webp",
+            "alt": "Turquoise case with its display and rotary input",
+            "caption": "The front panel places the display above the controls."
+          },
+          {
+            "path": "images/morph/view-21.webp",
+            "alt": "Inside the printed enclosure and its display opening",
+            "caption": "Inside the enclosure, the display opening sets the available space for the electronics."
+          }
+        ]
       },
       {
         "title": "Power and controls",
         "paragraphs": [
           "I integrated a rechargeable battery, TP4056 charging module, voltage converter and physical switch. The encoder handles menu navigation and its push button selects an item."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/morph/power.webp",
+            "alt": "Battery, voltage converter and switch connected on the bench",
+            "caption": "The battery and voltage converter connected for bench testing."
+          },
+          {
+            "path": "images/skittles/power.webp",
+            "alt": "Power circuit layout shared across the handheld and sorter builds",
+            "caption": "The same USB-C power board layout also went into SkittleSort."
+          }
+        ]
       },
       {
         "title": "Making it responsive",
@@ -66,28 +91,7 @@
         "bullets": []
       }
     ],
-    "gallery": [
-      {
-        "path": "images/morph/view-27.webp",
-        "alt": "MORPH handheld with the application menu on screen"
-      },
-      {
-        "path": "images/morph/view-20.webp",
-        "alt": "Turquoise case with its display and rotary input"
-      },
-      {
-        "path": "images/morph/view-21.webp",
-        "alt": "Inside the printed enclosure and its display opening"
-      },
-      {
-        "path": "images/morph/power.webp",
-        "alt": "Battery, voltage converter and switch connected on the bench"
-      },
-      {
-        "path": "images/skittles/power.webp",
-        "alt": "Power circuit layout shared across the handheld and sorter builds"
-      }
-    ],
+    "gallery": [],
     "report": null
   }
 }

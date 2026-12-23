@@ -41,7 +41,8 @@
     ],
     "cover": {
       "path": "images/robot-arm/base.webp",
-      "alt": "Transparent CAD view of the geared rotary base and drive pinion"
+      "alt": "Transparent CAD view of the geared rotary base and drive pinion",
+      "caption": "The small pinion on the right drives the larger gear inside the rotating base."
     },
     "sections": [
       {
@@ -59,12 +60,7 @@
         "bullets": []
       }
     ],
-    "gallery": [
-      {
-        "path": "images/robot-arm/base.webp",
-        "alt": "Transparent CAD view of the geared rotary base and drive pinion"
-      }
-    ],
+    "gallery": [],
     "report": null
   }
 }

@@ -41,7 +41,8 @@
     ],
     "cover": {
       "path": "images/gooseneck-optimization/mount.webp",
-      "alt": "Gooseneck CAD model with ribbed cutouts and mounting holes"
+      "alt": "Gooseneck CAD model with ribbed cutouts and mounting holes",
+      "caption": "The ribs connect three fixed mounting points while the cutouts reduce mass."
     },
     "sections": [
       {
@@ -59,23 +60,21 @@
         "bullets": []
       },
       {
-        "title": "What the result means",
+        "title": "Reading the stress plot",
         "paragraphs": [
           "The mass comparison comes from the CAD models. The stress plot shows a local peak near a fastener in an earlier study. The redesigned support still needs its joint assumptions and performance checked before it can be treated as validated."
         ],
-        "bullets": []
+        "bullets": [],
+        "photos": [
+          {
+            "path": "images/gooseneck-optimization/stress.webp",
+            "alt": "Early von Mises stress study showing a local peak near a mounting hole",
+            "caption": "The red region marks a local stress peak at a fastener in the earlier model."
+          }
+        ]
       }
     ],
-    "gallery": [
-      {
-        "path": "images/gooseneck-optimization/mount.webp",
-        "alt": "Gooseneck CAD model with ribbed cutouts and mounting holes"
-      },
-      {
-        "path": "images/gooseneck-optimization/stress.webp",
-        "alt": "Early von Mises stress study showing a local peak near a mounting hole"
-      }
-    ],
+    "gallery": [],
     "report": null
   }
 }
