@@ -1,76 +1,91 @@
 {
   "slug": "morph",
   "card": {
-    "title": "MORPH — An ESP32-Powered, Hackable Handheld Platform",
-    "meta": "Jul 2026 - Oct 2026",
-    "summary": "A customizable ESP32-powered handheld for embedded experimentation and running custom applications.",
+    "title": "MORPH handheld",
+    "meta": "Personal build · 2026",
+    "summary": "I built a pocket-sized ESP32 device that switches between live Ottawa transit information and games.",
     "tags": [
       "ESP32",
-      "Embedded",
-      "Hardware"
+      "CAD",
+      "Embedded systems"
     ],
     "wide": false,
     "cover": {
-      "path": "images/morph/Image (20).jpeg",
-      "alt": "ESP32 transit tracker"
+      "path": "images/morph/view-27.webp",
+      "alt": "MORPH handheld with the application menu on screen"
     }
   },
   "page": {
-    "title": "MORPH",
-    "browser_title": "ESP32 transit tracker – Rusafi",
-    "description": "A desk display that shows live OC Transpo arrivals for my commute.",
-    "intro": "An ESP32-Powered, Hackable Handheld Platform",
+    "title": "MORPH handheld",
+    "browser_title": "MORPH handheld · Rusafi Kamal",
+    "description": "I built a pocket-sized ESP32 device that switches between live Ottawa transit information and games.",
+    "intro": "I built a pocket-sized ESP32 device that switches between live Ottawa transit information and games.",
     "tags": [
       "ESP32",
-      "Embedded",
-      "Hardware"
+      "CAD",
+      "Embedded systems"
     ],
     "facts": [
       {
-        "label": "Context",
-        "value": "Personal project"
+        "label": "Build",
+        "value": "Jul – Oct 2026"
       },
       {
-        "label": "Tools",
-        "value": "ESP32, SolidWorks, ST7789 TFT Display, TP4056, DC-DC Buck Converter, Arduino IDE"
+        "label": "Display",
+        "value": "240 × 320 TFT"
+      },
+      {
+        "label": "Input",
+        "value": "Rotary encoder and buttons"
       }
     ],
-    "cover": null,
+    "cover": {
+      "path": "images/morph/view-27.webp",
+      "alt": "MORPH handheld with the application menu on screen"
+    },
     "sections": [
       {
-        "title": "What I did",
-        "paragraphs": [],
-        "bullets": [
-          "Designed a custom enclosure to house the ESP32, TFT display, rotary encoder, buttons, and supporting electronics within a compact handheld form factor.",
-          "Developed an integrated rechargeable power system using a TP4056 charging module, DC-DC buck converter, and physical power switch.",
-          "Integrated the electronic components into a single enclosure, considering component placement, accessibility, and internal wiring.",
-          "Optimized display rendering to reduce flickering and improve responsiveness."
-        ]
+        "title": "One enclosure, two uses",
+        "paragraphs": [
+          "I wanted a transit tracker I could also use as a handheld console. I modelled a case around the display, encoder, buttons and battery, then iterated on the openings and internal clearances."
+        ],
+        "bullets": []
       },
       {
-        "title": "Results",
-        "paragraphs": [],
-        "bullets": [
-          "MORPH has evolved into a functional handheld prototype that combines custom mechanical design, rechargeable power management, and interactive embedded software. The project has provided hands-on experience in integrating mechanical, electrical, and software systems into a compact device."
-        ]
+        "title": "Power and controls",
+        "paragraphs": [
+          "I integrated a rechargeable battery, TP4056 charging module, voltage converter and physical switch. The encoder handles menu navigation and its push button selects an item."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Making it responsive",
+        "paragraphs": [
+          "I worked through missed encoder steps and display tearing, then added a pause menu and a hold-to-return gesture so different applications could share the same controls."
+        ],
+        "bullets": []
       }
     ],
     "gallery": [
       {
-        "path": "images/morph/Image (24).jpeg",
-        "alt": "Morph, photo 1"
+        "path": "images/morph/view-27.webp",
+        "alt": "MORPH handheld with the application menu on screen"
       },
       {
-        "path": "images/morph/Image (21).jpeg",
-        "alt": "Morph, photo 2"
+        "path": "images/morph/view-20.webp",
+        "alt": "Turquoise case with its display and rotary input"
       },
       {
-        "path": "images/morph/Image (27).jpeg",
-        "alt": "Morph, photo 3"
+        "path": "images/morph/view-21.webp",
+        "alt": "Inside the printed enclosure and its display opening"
       },
       {
-        "path": "images/morph/Image (20).jpeg",
-        "alt": "Morph, photo 4"
+        "path": "images/morph/power.webp",
+        "alt": "Battery, voltage converter and switch connected on the bench"
+      },
+      {
+        "path": "images/skittles/power.webp",
+        "alt": "Power circuit layout shared across the handheld and sorter builds"
       }
     ],
     "report": null

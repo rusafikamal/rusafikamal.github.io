@@ -1,0 +1,94 @@
+{
+  "slug": "4access",
+  "card": {
+    "title": "4ACCESS drumstick wearable",
+    "meta": "Assistive design · Team project",
+    "summary": "Our team built an adjustable forearm cuff that holds a drumstick for a musician who needs support with their grip.",
+    "tags": [
+      "Prototyping",
+      "3D printing",
+      "Accessibility"
+    ],
+    "wide": false,
+    "cover": {
+      "path": "images/4access/showcase.webp",
+      "alt": "Team 4ACCESS display with the wearable, drumstick and practice pad"
+    }
+  },
+  "page": {
+    "title": "4ACCESS drumstick wearable",
+    "browser_title": "4ACCESS drumstick wearable · Rusafi Kamal",
+    "description": "Our team built an adjustable forearm cuff that holds a drumstick for a musician who needs support with their grip.",
+    "intro": "Our team built an adjustable forearm cuff that holds a drumstick for a musician who needs support with their grip.",
+    "tags": [
+      "Prototyping",
+      "3D printing",
+      "Accessibility"
+    ],
+    "facts": [
+      {
+        "label": "Team",
+        "value": "4ACCESS"
+      },
+      {
+        "label": "My role",
+        "value": "Design and fabrication"
+      },
+      {
+        "label": "Material",
+        "value": "PLA+ and fabric padding"
+      }
+    ],
+    "cover": {
+      "path": "images/4access/showcase.webp",
+      "alt": "Team 4ACCESS display with the wearable, drumstick and practice pad"
+    },
+    "sections": [
+      {
+        "title": "Designing around the player",
+        "paragraphs": [
+          "The cuff needed to hold a drumstick securely while remaining comfortable and easy to put on. Our team explored how cuff shape, strap placement and the angle of the stick affected the fit."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "My contribution",
+        "paragraphs": [
+          "I helped the team refine the design and manufactured prototypes. We progressed from a cardboard mock-up to printed cuff sections and a hinged clamp, then assembled a padded version with adjustable straps."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "Showing the mechanism",
+        "paragraphs": [
+          "At Design Day we displayed the wearable with a drumstick and practice pad. The separate printed components made it possible to replace the holder without rebuilding the whole cuff."
+        ],
+        "bullets": []
+      }
+    ],
+    "gallery": [
+      {
+        "path": "images/4access/showcase.webp",
+        "alt": "Team 4ACCESS display with the wearable, drumstick and practice pad"
+      },
+      {
+        "path": "images/4access/cardboard.webp",
+        "alt": "Cardboard forearm mock-up with adjustable ties"
+      },
+      {
+        "path": "images/4access/print.webp",
+        "alt": "Printing a curved cuff prototype"
+      },
+      {
+        "path": "images/4access/hinge.webp",
+        "alt": "Printed clamp halves and hinge pin"
+      },
+      {
+        "path": "images/4access/assembly.webp",
+        "alt": "Tightening the fasteners on the padded cuff"
+      }
+    ],
+    "report": null,
+    "source": "https://makerepo.com/RusafiK/2564.team-4access-accessible-drumstick-"
+  }
+}

@@ -1,21 +1,20 @@
 {
   "hero": {
-    "title": "Hi! I’m Rusafi",
-    "description": "a Mechanical Engineering student at the University of Ottawa with a strong interest in mechanical design, manufacturing, and hands-on prototyping. I enjoy building systems that combine mechanical and electrical components, with experience in CAD, fabrication, and iterative design through projects in automation and assistive technology. My recent work includes developing an automated sorting system and designing a carbon fiber layup mechanism, as well as a computer vision-based smart glasses prototype to support individuals with visual impairments.",
+    "title": "Rusafi Kamal",
+    "description": "I’m a third-year mechanical engineering student at the University of Ottawa. I build machines, design mechanisms and write the software that brings them to life.",
     "chips": [
-      "BASc Mechanical Engineering (Co-op)",
-      "Graduating 2029",
-      "Formula SAE aerodynamics"
+      "Mechanical Engineering Co-op",
+      "University of Ottawa"
     ]
   },
   "about": {
-    "background": "I study mechanical engineering at the University of Ottawa and learn best by building. On campus I supervise and train others in the Faculty of Engineering Makerspace, and I'm the Bambu Lab Campus Ambassador there.",
-    "current": "Working on aerodynamics with the Formula SAE team and looking for co-op roles in design, testing, or manufacturing.",
+    "background": "I moved from Saskatoon to Ottawa to study mechanical engineering. At the Makerspace, I help students turn sketches into working parts. On the Formula SAE team, I use simulation and track data to understand how those parts perform.",
+    "current": "I’m preparing for a winter 2027 co-op at Canadian Nuclear Laboratories in Chalk River. Alongside my studies, I’m developing a three-axis robotic arm and working on Formula SAE aerodynamics.",
     "resume": "resume/rusafi-resume.pdf"
   },
   "contact": {
-    "title": "Let's work together",
-    "description": "I'm open to co-op placements and engineering project collaborations.",
+    "title": "Get in touch",
+    "description": "Have a project in mind or a question about one of my builds?",
     "links": [
       {
         "label": "Email me",

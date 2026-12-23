@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gooseneck topology optimization – Rusafi</title>
-<meta name="description" content="Using SolidWorks topology optimization to take weight out of a gooseneck part without losing the strength it needs.">
+<title>Formula SAE rear wing mount · Rusafi Kamal</title>
+<meta name="description" content="I used topology optimization to reduce the modelled mass of a rear wing support by over 50% while keeping its mounting points.">
 <meta name="theme-color" content="#0a1a3a">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -35,8 +35,9 @@
   <div class="navbg glass" aria-hidden="true"></div>
   <nav aria-label="Main">
     <span class="lens" aria-hidden="true"></span>
-    <a class="me" href="../index.html#top">Rusafi</a>
+    <a class="me" href="../index.html#top">RK</a>
     <a href="../index.html#projects" data-current>Projects</a>
+    <a href="../index.html#experience">Experience</a>
     <a href="../index.html#skills">Skills</a>
     <a href="../index.html#about">About</a>
     <a href="../index.html#contact">Contact</a>
@@ -47,19 +48,20 @@
   <a class="back" href="../index.html#projects">All projects</a>
   <section class="phero">
     <div class="hero-card glass">
-      <h1 class="ptitle">Gooseneck topology optimization</h1>
-      <p>Using SolidWorks topology optimization to take weight out of a gooseneck part without losing the strength it needs.</p>
-      <div class="stats"><span class="chip">Topology optimization</span><span class="chip">FEA</span><span class="chip">SolidWorks</span></div>
-      <dl class="facts"><div><dt>Context</dt><dd>uOttawa Formula SAE</dd></div><div><dt>Status</dt><dd>In progress</dd></div><div><dt>Tools</dt><dd>SolidWorks Simulation</dd></div></dl>
+      <h1 class="ptitle">Formula SAE rear wing mount</h1>
+      <p>I used topology optimization to reduce the modelled mass of a rear wing support by over 50% while keeping its mounting points.</p>
+      <div class="stats"><span class="chip">SolidWorks</span><span class="chip">FEA</span><span class="chip">Topology optimization</span></div>
+      <dl class="facts"><div><dt>Team</dt><dd>uOttawa Formula SAE</dd></div><div><dt>Part</dt><dd>Rear wing gooseneck</dd></div><div><dt>Result</dt><dd>Over 50% less CAD mass</dd></div></dl>
     </div>
-    
+    <img class="cover" src="../images/gooseneck-optimization/mount.webp" alt="Gooseneck CAD model with ribbed cutouts and mounting holes">
   </section>
-  <section class="block"><h2>The problem</h2><div class="panel glass prose"><p>The gooseneck carries load, so any weight reduction has to leave it structurally sound.</p></div></section>
-<section class="block"><h2>What I did</h2><div class="panel glass prose"><ul><li>Set up topology optimization in SolidWorks to suggest weight-reducing cutouts</li><li>Checking each candidate design with FEA to confirm it keeps its structural integrity</li></ul></div></section>
-<section class="block"><h2>Results</h2><div class="panel glass prose"><ul><li>Analysis is in progress. Results will be added here when it is complete.</li></ul></div></section>
+  <section class="block"><h2>Where the load enters</h2><div class="panel glass prose"><p>The rear wing loads pass through two curved supports to the chassis. A failed joint prompted a closer look at how those supports shared load. I kept the wing, chassis and crossmember interfaces fixed while exploring changes to the material between them.</p></div></section>
+<section class="block"><h2>From simulation to geometry</h2><div class="panel glass prose"><p>I used SolidWorks Simulation to identify material that contributed less to the load path. I translated the study into a connected pattern of ribs and cutouts, keeping material around the fasteners and considering how the part could be fabricated.</p></div></section>
+<section class="block"><h2>What the result means</h2><div class="panel glass prose"><p>The mass comparison comes from the CAD models. The stress plot shows a local peak near a fastener in an earlier study. The redesigned support still needs its joint assumptions and performance checked before it can be treated as validated.</p></div></section>
+<section class="block" id="gallery-section"><h2>Gallery</h2><div class="gallery"><button class="shot" type="button"><img loading="lazy" src="../images/gooseneck-optimization/mount.webp" alt="Gooseneck CAD model with ribbed cutouts and mounting holes"></button><button class="shot" type="button"><img loading="lazy" src="../images/gooseneck-optimization/stress.webp" alt="Early von Mises stress study showing a local peak near a mounting hole"></button></div></section>
 </main>
 
-<footer>© <span id="y"></span> Rusafi · University of Ottawa</footer>
+<footer>© <span id="y"></span> Rusafi Kamal · University of Ottawa</footer>
 <script src="../site.js" defer></script>
 </body>
 </html>

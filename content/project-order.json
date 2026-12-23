@@ -1,9 +1,11 @@
 [
-  "fsae-aero",
-  "gooseneck-optimization",
-  "silicone-enclosure",
+  "skittles",
   "morph",
+  "gooseneck-optimization",
+  "maintenance",
+  "4access",
   "cf-layup",
-  "robot-arm",
-  "omega"
+  "omega",
+  "desk-lamp",
+  "robot-arm"
 ]

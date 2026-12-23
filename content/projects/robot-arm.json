@@ -1,66 +1,70 @@
 {
   "slug": "robot-arm",
   "card": {
-    "title": "3DOF robot arm",
-    "meta": "Jan 2026 - Present",
-    "summary": "A three-axis robot arm built around an ESP32 and controlled wirelessly over Bluetooth.",
+    "title": "Three-axis robotic arm",
+    "meta": "In development · 2026",
+    "summary": "I’m developing a battery-powered robotic arm with a geared rotary base and Bluetooth control.",
     "tags": [
-      "ESP32",
       "Robotics",
-      "Embedded"
+      "ESP32",
+      "Gear design"
     ],
     "wide": false,
-    "cover": null
+    "cover": {
+      "path": "images/robot-arm/base.webp",
+      "alt": "Transparent CAD view of the geared rotary base and drive pinion"
+    }
   },
   "page": {
-    "title": "3DOF robot arm",
-    "browser_title": "3DOF robot arm – Rusafi",
-    "description": "A three-axis robot arm built around an ESP32 and controlled wirelessly over Bluetooth.",
-    "intro": "A three-axis robot arm built around an ESP32 and controlled wirelessly over Bluetooth.",
+    "title": "Three-axis robotic arm",
+    "browser_title": "Three-axis robotic arm · Rusafi Kamal",
+    "description": "I’m developing a battery-powered robotic arm with a geared rotary base and Bluetooth control.",
+    "intro": "I’m developing a battery-powered robotic arm with a geared rotary base and Bluetooth control.",
     "tags": [
-      "ESP32",
       "Robotics",
-      "Embedded"
+      "ESP32",
+      "Gear design"
     ],
     "facts": [
       {
-        "label": "Context",
-        "value": "Personal project"
+        "label": "Status",
+        "value": "In development"
       },
       {
-        "label": "Tools",
-        "value": "ESP32, MG90S servos, Dabble, perfboard"
+        "label": "Target payload",
+        "value": "150 g"
+      },
+      {
+        "label": "Target joint travel",
+        "value": "180° per joint"
       }
     ],
-    "cover": null,
+    "cover": {
+      "path": "images/robot-arm/base.webp",
+      "alt": "Transparent CAD view of the geared rotary base and drive pinion"
+    },
     "sections": [
       {
-        "title": "The problem",
+        "title": "Starting at the base",
         "paragraphs": [
-          "A small three-axis arm that moves reliably on battery power and can be driven wirelessly."
+          "I modelled the rotary base around a small drive pinion and a larger driven gear. The transparent CAD view shows the gear mesh and the available space inside the housing."
         ],
         "bullets": []
       },
       {
-        "title": "What I did",
-        "paragraphs": [],
-        "bullets": [
-          "Chose and wired MG90S servos for the three joints",
-          "Designed the power system: a LiPo battery with a boost converter",
-          "Laid out the electronics on perfboard",
-          "Wrote firmware with Dabble Bluetooth control and a passive buzzer for audio feedback",
-          "Built and refined it iteratively through hands-on testing in a makerspace"
-        ]
-      },
-      {
-        "title": "Results",
-        "paragraphs": [],
-        "bullets": [
-          "A complete electronics and firmware package: servo drive, battery power, Bluetooth control, and buzzer feedback."
-        ]
+        "title": "Electronics and next steps",
+        "paragraphs": [
+          "I designed and soldered the power distribution board and worked on the battery, charging circuit and Bluetooth controls. Full assembly and load testing are still ahead. The payload and travel figures are design targets."
+        ],
+        "bullets": []
       }
     ],
-    "gallery": [],
+    "gallery": [
+      {
+        "path": "images/robot-arm/base.webp",
+        "alt": "Transparent CAD view of the geared rotary base and drive pinion"
+      }
+    ],
     "report": null
   }
 }
